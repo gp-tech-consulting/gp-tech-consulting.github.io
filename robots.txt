@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guides.gp-tech.co.uk/sitemap.xml
+Sitemap: https://gp-tech-consulting.github.io/sitemap.xml
