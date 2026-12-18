@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>When did your bank last review its firewall rules properly | GP Tech</title>
+<meta name="description" content="When did your bank last review its firewall rules properly — a GP Tech field guide for US banks and credit unions.">
+<style>body{font-family:Georgia,serif;max-width:680px;margin:60px auto;padding:0 20px;line-height:1.7;color:#222}a{color:#1a5276}li{margin-bottom:10px}footer{margin-top:60px;border-top:1px solid #ddd;padding-top:20px;font-size:.9em;color:#555}h1{font-size:1.5em}</style></head><body><h1>When did your bank last review its firewall rules properly</h1>
+<p>Ask a US bank when its firewall ruleset was last reviewed end to end and the honest answer is usually years, not months.</p>
+<p>Fortinet and Palo Alto estates accumulate rules the way cores accumulate code: emergency changes that never expired, NAT rules for decommissioned systems, permit-any entries that solved a Friday problem and stayed forever.</p>
+<p>Examiners know this. FFIEC workpapers ask about rule review cadence, change documentation, and whether management sees the results.</p>
+<p>A proper perimeter review covers:</p>
+<ul>
+<li>Rule recertification: every rule has an owner, a business justification and a review date — or it is removed.</li>
+<li>Shadowed and redundant rules: typically 20 to 40 percent of a mature ruleset is unreachable or duplicated.</li>
+<li>Inbound exposure: every externally reachable service verified against what the bank actually intends to publish.</li>
+<li>Segmentation between trust zones, especially cardholder data, core banking, and corporate IT.</li>
+<li>Logging on deny rules and the inspection profile applied to permitted traffic — a permit without IPS is a hole with paperwork.</li>
+</ul>
+<p>For banks running FortiGate clusters, the review also covers firmware currency, FortiManager policy consistency, and whether admin interfaces are reachable only from the management network.</p>
+<p>GP Tech runs fixed-scope Fortinet perimeter reviews for US banks — ruleset analysis, exposure validation and examiner-ready findings. See <a href="https://us.gp-tech.co.uk/services/fortinet-perimeter-review/">https://us.gp-tech.co.uk/services/fortinet-perimeter-review/</a></p>
+<h2>About GP Tech: senior network and security consulting for US financial institutions.</h2>
+<h2>Contact: hi@gp-tech.co.uk — https://us.gp-tech.co.uk</h2>
+<footer><a href="../index.html">← All field guides</a> · <a href="https://us.gp-tech.co.uk">GP Tech US</a></footer></body></html>

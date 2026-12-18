@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Windows Server patching in a bank: the ring model that works | GP Tech</title>
+<meta name="description" content="Windows Server patching in a bank: the ring model that works — a GP Tech field guide for US banks and credit unions.">
+<style>body{font-family:Georgia,serif;max-width:680px;margin:60px auto;padding:0 20px;line-height:1.7;color:#222}a{color:#1a5276}li{margin-bottom:10px}footer{margin-top:60px;border-top:1px solid #ddd;padding-top:20px;font-size:.9em;color:#555}h1{font-size:1.5em}</style></head><body><h1>Windows Server patching in a bank: the ring model that works</h1>
+<p>Patch Tuesday is monthly. Bank change freezes, maintenance windows and examiner expectations turn it into an operational discipline, not an event.</p>
+<p>The ring model that survives both outages and exams:</p>
+<ul>
+<li>Ring 0 — lab or test systems patching within days of release. This is where driver and application conflicts surface.</li>
+<li>Ring 1 — non-critical production: dev servers, internal tools, systems with tolerant business owners. One week behind Ring 0.</li>
+<li>Ring 2 — general production servers, two weeks after release, inside the standard change window.</li>
+<li>Ring 3 — core-adjacent and clustered systems on extended validation, with pre-approved rollback plans.</li>
+</ul>
+<p>The governance layer matters as much as the rings: a documented SLA per severity, an exceptions register for anything past due, and monthly compliance reporting a committee actually reads.</p>
+<p>For internet-facing systems the model compresses — CISA KEV entries on exposed services get emergency-change treatment regardless of the calendar.</p>
+<p>Banks that fail exams on patching rarely fail on unpatched systems; they fail on undocumented ones.</p>
+<p>GP Tech provides vulnerability and patch management consulting for US banks — ring design, tooling and evidence. See <a href="https://us.gp-tech.co.uk/services/vulnerability-management-consulting/">https://us.gp-tech.co.uk/services/vulnerability-management-consulting/</a></p>
+<h2>About GP Tech: hands-on infrastructure consulting for US financial institutions.</h2>
+<h2>Contact: hi@gp-tech.co.uk — https://us.gp-tech.co.uk</h2>
+<footer><a href="../index.html">← All field guides</a> · <a href="https://us.gp-tech.co.uk">GP Tech US</a></footer></body></html>

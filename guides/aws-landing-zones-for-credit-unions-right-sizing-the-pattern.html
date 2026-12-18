@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>AWS landing zones for credit unions: right-sizing the pattern | GP Tech</title>
+<meta name="description" content="AWS landing zones for credit unions: right-sizing the pattern — a GP Tech field guide for US banks and credit unions.">
+<style>body{font-family:Georgia,serif;max-width:680px;margin:60px auto;padding:0 20px;line-height:1.7;color:#222}a{color:#1a5276}li{margin-bottom:10px}footer{margin-top:60px;border-top:1px solid #ddd;padding-top:20px;font-size:.9em;color:#555}h1{font-size:1.5em}</style></head><body><h1>AWS landing zones for credit unions: right-sizing the pattern</h1>
+<p>Credit unions face the same NCUA examination pressure as banks but run a fraction of the IT headcount. The enterprise AWS landing zone pattern needs adapting, not copying.</p>
+<p>What right-sized looks like for a credit union:</p>
+<ul>
+<li>AWS Organizations with separate accounts — but four or five, not forty: management, security/logging, production, non-production, and optionally DR.</li>
+<li>Control Tower for guardrails is legitimate here; the alternative is hand-rolled SCPs that drift.</li>
+<li>Centralised CloudTrail and GuardDuty across accounts — the NCUA examiner&#x27;s equivalent question set expects visibility, and this answers it cheaply.</li>
+<li>Private connectivity for core-adjacent workloads; public-facing applications behind a WAF with managed rules.</li>
+<li>Cost controls as a first-class guardrail — billing alarms and budget alerts configured in the landing zone, not discovered at renewal.</li>
+</ul>
+<p>The traps are the same as banks: organic account sprawl, inconsistent policy application, and no evidence trail for the controls that exist.</p>
+<p>A focused landing-zone build for a credit union is a weeks-long engagement, not a programme.</p>
+<p>GP Tech delivers AWS consulting for credit unions and community banks — landing zones sized for the institution. See <a href="https://us.gp-tech.co.uk/services/aws-cloud-consulting/">https://us.gp-tech.co.uk/services/aws-cloud-consulting/</a></p>
+<h2>About GP Tech: senior cloud and infrastructure consulting for US financial institutions.</h2>
+<h2>Contact: hi@gp-tech.co.uk — https://us.gp-tech.co.uk</h2>
+<footer><a href="../index.html">← All field guides</a> · <a href="https://us.gp-tech.co.uk">GP Tech US</a></footer></body></html>
